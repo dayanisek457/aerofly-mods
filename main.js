@@ -40,7 +40,7 @@ renderCatalog();
 function renderRelease(release){
   text('download-release','Public release · '+v(release)+(release===latest?' · Latest':''));
   text('release-description',release.description);
-  text('release-hosting',release.hosting||'Files are hosted on Google Drive.');
+  text('release-hosting',release.hosting||'Files are hosted directly on GitHub Pages.');
   byId('release-notes').hidden=!release.changelog;
   text('release-compat',release.compatibility||'');
   byId('release-changes').innerHTML=(release.changelog||[]).map(x=>'<li>'+esc(x)+'</li>').join('');

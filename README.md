@@ -1,6 +1,6 @@
 # Aerofly Mods by Yanis
 
-Public website for independent Aerofly FS Global modifications. The only currently public mod is A330 Realism v1.0 (Full, Interior and Visual editions). Downloads remain hosted on Google Drive.
+Public website for independent Aerofly FS Global modifications. A330 Realism v1.1 (six editions) and archived v1.0 (three editions) are hosted as separate static TME files on GitHub Pages.
 
 ## Maintenance
 
@@ -14,7 +14,7 @@ This is a dependency-free static website. GitHub Pages serves the root of the pu
 
 ## Publish an update
 
-1. Ensure every download link is public and the version is approved for release.
+1. Ensure every download link is public and the version is approved for release. Store each version in its own release folder; use relative URL paths and `direct: true` for download links. Never embed binary mod data in JavaScript, preload TME files, or fetch them during page initialization. The catalog contains metadata only; native download links request the selected file on click. Only the selected release's cards are rendered, and gallery thumbnails use lazy loading.
 2. In `catalog.js`, insert the new release at the start of the corresponding mod's `releases` array. The first release is the latest; older entries remain selectable. A deep link can use `?mod=a330-realism&version=1.0`.
 3. To add another mod, copy the existing catalog object, set a unique `id`, name, aircraft, simulator, category, format, description, hero, gallery, releases and FAQ, then add its assets. Only one entry should have `featured: true`.
 4. Serve the website locally (e.g. `python3 -m http.server 8080` from the directory containing index.html) and check the new entry, gallery, version selector and all download links before committing.

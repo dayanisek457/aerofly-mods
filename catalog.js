@@ -107,12 +107,13 @@ window.MOD_CATALOG = [
 },
       {
         version: '1.0',
-        folder: 'https://drive.google.com/drive/folders/1z52xUKWZvGcBfhDtXd5d48euppTm2hek',
-        description: 'Choose your TME edition and download it directly from the official release folder on Google Drive.',
+        folder: 'https://github.com/dayanisek457/aerofly-mods/tree/main/A330%20Realism%20mod%201.0',
+        hosting: 'Files are hosted directly on GitHub Pages.',
+        description: 'Archived release. Choose your free TME edition and download directly.',
         editions: [
-          { name: 'Full', description: 'The all-in-one edition of the A330 realism mod.', size: '371 KB', format: 'TME', recommended: true, symbol: 'full', url: 'https://drive.google.com/file/d/12RqQkTSyY9AHhKL7aeg_ULBV9SUG4-kY/view?usp=drive_link' },
-          { name: 'Interior', description: 'For pilots who prefer an interior-focused realism package.', size: '372 KB', format: 'TME', symbol: 'interior', url: 'https://drive.google.com/file/d/1cYmtG9gqWRFAcMEdNi4QM5mgWm0tqdpe/view?usp=drive_link' },
-          { name: 'Visual', description: 'For simmers who prefer an exterior visual-effects focused package.', size: '370 KB', format: 'TME', symbol: 'visual', url: 'https://drive.google.com/file/d/1xqgrYErie1K9jrgkEUxPBl62-cuZumsh/view?usp=drive_link' }
+          { name: 'Full', description: 'The all-in-one edition of the A330 realism mod.', size: '371 KB', format: 'TME', recommended: true, symbol: 'full', url: 'A330%20Realism%20mod%201.0/A330_Realism_v1.0_Full.tme', direct: true },
+          { name: 'Interior', description: 'For pilots who prefer an interior-focused realism package.', size: '372 KB', format: 'TME', symbol: 'interior', url: 'A330%20Realism%20mod%201.0/A330_Realism_v1.0_Interior.tme', direct: true },
+          { name: 'Visual', description: 'For simmers who prefer an exterior visual-effects focused package.', size: '370 KB', format: 'TME', symbol: 'visual', url: 'A330%20Realism%20mod%201.0/A330_Realism_v1.0_Visual.tme', direct: true }
         ]
       }
     ],
