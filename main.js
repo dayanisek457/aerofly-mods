@@ -40,7 +40,11 @@ renderCatalog();
 function renderRelease(release){
   text('download-release','Public release · '+v(release)+(release===latest?' · Latest':''));
   text('release-description',release.description);
-  byId('editions').innerHTML=release.editions.map(e=>`<article class="edition ${e.recommended?'featured-edition':''}"><div class="edition-top"><div class="edition-symbol ${esc(e.symbol||'full')}-symbol" aria-hidden="true"><i></i><i></i><i></i></div>${e.recommended?'<span class="edition-tag">Complete edition</span>':''}</div><h3>${esc(e.name)}</h3><p>${esc(e.description)}</p><div class="edition-bottom"><div class="file-meta"><span>${esc(v(release))}</span><span>${esc(e.format)}</span>${e.size?'<span>'+esc(e.size)+'</span>':''}</div><a class="button ${e.recommended?'primary':'outline'}" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Download ${esc(e.name)}</a></div></article>`).join('');
+  text('release-hosting',release.hosting||'Files are hosted on Google Drive.');
+  byId('release-notes').hidden=!release.changelog;
+  text('release-compat',release.compatibility||'');
+  byId('release-changes').innerHTML=(release.changelog||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
+  byId('editions').innerHTML=release.editions.map(e=>`<article class="edition ${e.recommended?'featured-edition':''}"><div class="edition-top"><div class="edition-symbol ${esc(e.symbol||'full')}-symbol" aria-hidden="true"><i></i><i></i><i></i></div>${e.recommended?'<span class="edition-tag">Recommended</span>':''}</div><h3>${esc(e.name)}</h3><p>${esc(e.description)}</p><div class="edition-bottom"><div class="file-meta"><span>${esc(v(release))}</span><span>${esc(e.format)}</span>${e.size?'<span>'+esc(e.size)+'</span>':''}</div><a class="button ${e.recommended?'primary':'outline'}" href="${esc(e.url)}" ${e.direct?'download':'target="_blank" rel="noopener noreferrer"'}>Download ${esc(e.name)}</a></div></article>`).join('');
   byId('release-folder').hidden=!release.folder;
   if(release.folder)byId('release-folder').href=release.folder;
 }
