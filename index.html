@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d13">
+  <meta name="description" content="Aerofly Mods by Yanis — independent modifications for Aerofly FS Global. Browse releases, real simulator screenshots and downloads.">
+  <title>Aerofly Mods by Yanis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/skyx-logo.webp" type="image/webp">
+  <script src="catalog.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="nav-shell">
+      <a class="wordmark" href="./" aria-label="Aerofly Mods by Yanis home"><img class="brand-logo" src="assets/skyx-logo.webp" alt="SkyX International logo"><span class="brand-name">Aerofly Mods <small>by Yanis</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#mods" class="nav-link catalog-nav">Mods</a>
+        <a href="#showcase" class="nav-link" data-gallery-nav>Gallery</a>
+        <a href="#support" class="nav-link">Support</a>
+        <a href="#downloads" class="nav-download">Downloads</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <noscript><div class="shell noscript"><p>Enable JavaScript to browse the mod catalog, gallery and downloads.</p><a href="https://drive.google.com/drive/folders/1z52xUKWZvGcBfhDtXd5d48euppTm2hek">Open the A330 v1.0 release folder</a></div></noscript>
+    <section class="hero" id="top">
+      <div class="hero-photo"><img id="hero-img" alt="" fetchpriority="high"></div>
+      <div class="hero-content">
+        <div class="hero-copy">
+          <div class="release-label"><span></span> <b id="featured-label">AVAILABLE NOW</b> <span class="separator"></span> <b id="hero-release"></b></div>
+          <h1 id="hero-title"></h1>
+          <p id="hero-description"></p>
+          <div class="hero-actions">
+            <a class="button primary" href="#downloads" id="hero-download">Download</a>
+            <a class="button secondary" href="#showcase" data-gallery-nav>Explore visuals</a>
+          </div>
+        </div>
+        <div class="hero-credit">Captured in Aerofly FS Global</div>
+      </div>
+    </section>
+    <div class="overview-strip" id="overview">
+      <div class="strip-inner">
+        <div><small>AIRCRAFT</small><strong id="mod-aircraft"></strong></div>
+        <div><small>SIMULATOR</small><strong id="mod-simulator"></strong></div>
+        <div><small>LATEST RELEASE</small><strong id="mod-version"></strong></div>
+        <div><small>FORMAT</small><strong id="mod-format"></strong></div>
+      </div>
+    </div>
+
+    <section class="shell catalog-section" id="mods" aria-labelledby="mods-title">
+      <div class="catalog-head"><h2 id="mods-title">Mod library.</h2><label class="catalog-search" id="search-wrap" hidden><span>Search mods</span><input id="mod-search" type="search" placeholder="Search aircraft or mods"></label></div>
+      <div class="mod-grid" id="mod-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>No mods match your search.</p>
+    </section>
+
+    <section class="shell showcase" id="showcase" aria-labelledby="gallery-title">
+      <div class="section-intro">
+        <div><p class="eyebrow">In-simulator showcase</p><h2 id="gallery-title">Realism in motion.</h2></div>
+        <p id="gallery-description"></p>
+      </div>
+      <div class="gallery">
+        <div class="main-image">
+          <button type="button" class="image-open" id="open-image" aria-label="View screenshot full size"><img id="featured-img" alt="" loading="lazy"></button>
+          <button class="expand" id="expand" type="button" aria-label="Enlarge screenshot" title="Enlarge screenshot"><span aria-hidden="true"></span></button>
+          <div class="image-title"><span class="shot-index" id="shot-index"></span><strong id="shot-title"></strong><span id="shot-detail"></span></div>
+        </div>
+        <div id="thumbnails" class="thumbnails" role="group" aria-label="Choose a screenshot"></div>
+      </div>
+    </section>
+
+    <section class="download-area" id="downloads" aria-labelledby="download-title">
+      <div class="shell">
+        <div class="section-intro download-intro">
+          <div><p class="eyebrow" id="download-release"></p><h2 id="download-title">Choose your edition.</h2></div>
+          <p id="release-description"></p>
+        </div>
+        <label id="release-picker" class="release-picker" hidden><span>Release version</span><select id="release-select"></select></label>
+        <div class="editions" id="editions"></div>
+        <div class="release-line"><span>Files are hosted on Google Drive.</span><a id="release-folder" target="_blank" rel="noopener noreferrer">View release folder</a></div>
+      </div>
+    </section>
+
+    <section class="shell support" id="support" aria-labelledby="support-title">
+      <div class="support-heading"><p class="eyebrow">Installation &amp; compatibility</p><h2 id="support-title">Before you fly.</h2><p>Keep a backup and test the mod on your device. Simulator builds and graphics renderers can behave differently.</p></div>
+      <div class="faq" id="faq"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <a class="wordmark" href="./" aria-label="Aerofly Mods by Yanis home"><img class="brand-logo" src="assets/skyx-logo.webp" alt=""><span class="brand-name">Aerofly Mods <small>by Yanis</small></span></a>
+      <p>Independent modifications for simulation use. Not affiliated with IPACS, aircraft manufacturers or airlines depicted.</p>
+      <a href="#mods" class="footer-download">Mod library</a>
+    </div>
+  </footer>
+  <dialog id="lightbox" aria-label="Screenshot viewer">
+    <div class="lightbox-bar"><div><strong id="dialog-title"></strong><span id="dialog-count"></span></div><button id="close-lightbox" type="button" aria-label="Close screenshot viewer">×</button></div>
+    <div class="lightbox-image"><button id="prev" class="lightbox-nav" type="button" aria-label="Previous screenshot">‹</button><img id="dialog-img" alt=""><button id="next" class="lightbox-nav" type="button" aria-label="Next screenshot">›</button></div>
+    <p id="dialog-caption"></p>
+  </dialog>
+</body>
+</html>
