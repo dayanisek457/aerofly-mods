@@ -23,7 +23,7 @@ window.MOD_CATALOG = [
     releases: [
       {
   "version": "1.1",
-  "folder": "https://github.com/dayanisek457/aerofly-mods/tree/main/A330%20Realism%20mod%201.1",
+  "folder": "https://github.com/dayanisek457/aerofly-mods/tree/main/mods/realism-mods/A330/v1.1",
   "hosting": "Files are hosted directly on GitHub Pages.",
   "description": "Six free editions. Choose your performance profile, then Visual (visual effects only) or Full (visual effects plus physics and camera changes).",
   "changelog": [
@@ -50,7 +50,7 @@ window.MOD_CATALOG = [
       "format": "TME",
       "recommended": false,
       "symbol": "full",
-      "url": "A330%20Realism%20mod%201.1/A330_Realism_v1.1_Lite_Full.tme",
+      "url": "mods/realism-mods/A330/v1.1/A330_Realism_v1.1_Lite_Full.tme",
       "direct": true
     },
     {
@@ -60,7 +60,7 @@ window.MOD_CATALOG = [
       "format": "TME",
       "recommended": false,
       "symbol": "visual",
-      "url": "A330%20Realism%20mod%201.1/A330_Realism_v1.1_Lite_Visual.tme",
+      "url": "mods/realism-mods/A330/v1.1/A330_Realism_v1.1_Lite_Visual.tme",
       "direct": true
     },
     {
@@ -70,7 +70,7 @@ window.MOD_CATALOG = [
       "format": "TME",
       "recommended": true,
       "symbol": "full",
-      "url": "A330%20Realism%20mod%201.1/A330_Realism_v1.1_Perf_Full.tme",
+      "url": "mods/realism-mods/A330/v1.1/A330_Realism_v1.1_Perf_Full.tme",
       "direct": true
     },
     {
@@ -80,7 +80,7 @@ window.MOD_CATALOG = [
       "format": "TME",
       "recommended": true,
       "symbol": "visual",
-      "url": "A330%20Realism%20mod%201.1/A330_Realism_v1.1_Perf_Visual.tme",
+      "url": "mods/realism-mods/A330/v1.1/A330_Realism_v1.1_Perf_Visual.tme",
       "direct": true
     },
     {
@@ -90,7 +90,7 @@ window.MOD_CATALOG = [
       "format": "TME",
       "recommended": false,
       "symbol": "full",
-      "url": "A330%20Realism%20mod%201.1/A330_Realism_v1.1_Detail_Full.tme",
+      "url": "mods/realism-mods/A330/v1.1/A330_Realism_v1.1_Detail_Full.tme",
       "direct": true
     },
     {
@@ -100,20 +100,20 @@ window.MOD_CATALOG = [
       "format": "TME",
       "recommended": false,
       "symbol": "visual",
-      "url": "A330%20Realism%20mod%201.1/A330_Realism_v1.1_Detail_Visual.tme",
+      "url": "mods/realism-mods/A330/v1.1/A330_Realism_v1.1_Detail_Visual.tme",
       "direct": true
     }
   ]
 },
       {
         version: '1.0',
-        folder: 'https://github.com/dayanisek457/aerofly-mods/tree/main/A330%20Realism%20mod%201.0',
+        folder: 'https://github.com/dayanisek457/aerofly-mods/tree/main/mods/realism-mods/A330/v1.0',
         hosting: 'Files are hosted directly on GitHub Pages.',
         description: 'Archived release. Choose your free TME edition and download directly.',
         editions: [
-          { name: 'Full', description: 'The all-in-one edition of the A330 realism mod.', size: '371 KB', format: 'TME', recommended: true, symbol: 'full', url: 'A330%20Realism%20mod%201.0/A330_Realism_v1.0_Full.tme', direct: true },
-          { name: 'Interior', description: 'For pilots who prefer an interior-focused realism package.', size: '372 KB', format: 'TME', symbol: 'interior', url: 'A330%20Realism%20mod%201.0/A330_Realism_v1.0_Interior.tme', direct: true },
-          { name: 'Visual', description: 'For simmers who prefer an exterior visual-effects focused package.', size: '370 KB', format: 'TME', symbol: 'visual', url: 'A330%20Realism%20mod%201.0/A330_Realism_v1.0_Visual.tme', direct: true }
+          { name: 'Full', description: 'The all-in-one edition of the A330 realism mod.', size: '371 KB', format: 'TME', recommended: true, symbol: 'full', url: 'mods/realism-mods/A330/v1.0/A330_Realism_v1.0_Full.tme', direct: true },
+          { name: 'Interior', description: 'For pilots who prefer an interior-focused realism package.', size: '372 KB', format: 'TME', symbol: 'interior', url: 'mods/realism-mods/A330/v1.0/A330_Realism_v1.0_Interior.tme', direct: true },
+          { name: 'Visual', description: 'For simmers who prefer an exterior visual-effects focused package.', size: '370 KB', format: 'TME', symbol: 'visual', url: 'mods/realism-mods/A330/v1.0/A330_Realism_v1.0_Visual.tme', direct: true }
         ]
       }
     ],

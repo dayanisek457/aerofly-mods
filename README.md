@@ -21,3 +21,7 @@ This is a dependency-free static website. GitHub Pages serves the root of the pu
 5. Commit to main; GitHub Pages automatically deploys the updated website.
 
 Do not place private or unreleased mod files in the website repo. Screenshots and SkyX branding remain their respective owners' material; the site is an independent community project, not affiliated with IPACS, Airbus or the airlines shown.
+
+## Release directory convention
+
+`mods/<category>/<aircraft-or-mod-id>/v<version>/` contains only the public release files, checksums and release notes. For example, `mods/realism-mods/A330/v1.1/`. Keep catalog download URLs relative to the site root and use native on-demand download links. Never preload release binaries.
