@@ -35,7 +35,7 @@ window.MOD_CATALOG = [
     "Hot brake glow and sustained-skidding smoke on Performance and Detail.",
     "Revised cockpit camera damping in Full.",
     "Three additional camera views and revised ground-roll audio on Detail Full.",
-    "Contrails begin approximately 26 metres farther behind the aircraft, matching Soussazx’s positioning.",
+    "Contrails begin approximately 26 metres farther behind the aircraft",
     "Gradual transition from faint vapor to dense contrails.",
     "Temperature-dependent formation distance.",
     "Preserved curved movement and aerodynamic drift.",
