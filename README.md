@@ -29,3 +29,7 @@ Do not place private or unreleased mod files in the website repo. Screenshots an
 ## Mod licensing
 
 Public mod contributions are covered by [AMY-CML v1.0](mods/LICENSE.md) unless expressly stated otherwise. Include a copy of the license in every release folder and link to it from the download area. Website and research-lab code are outside this license. Do not assume third-party assets are licensed by Yanis.
+
+## Community navigation
+
+The header includes a highlighted Donate link to the existing optional Stripe donation section and a Discord link to https://discord.gg/jvDP88bn5x. Both remain visible on narrow screens; Discord opens in a new tab.
