@@ -25,3 +25,7 @@ Vulkan compatibility confirmed by Yanis on Oppo Pad 3 Pro, Snapdragon 8 Gen 3, 1
 - Detail: More noticeable FPS drop, significantly improved.
 
 Visual: visual effects only. Full: visual effects, physics and camera changes. All editions free. Source: aerofly-fs-modding-lab/releases/a330/v1.1/output; all six Git blob hashes verified identical.
+
+## License
+
+Original mod contributions are subject to [AMY-CML v1.0](LICENSE.md). Free personal use and private non-commercial modifications are permitted; redistribution requires prior written approval. Retain attribution and the official website link.

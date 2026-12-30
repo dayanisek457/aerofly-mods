@@ -25,3 +25,7 @@ Do not place private or unreleased mod files in the website repo. Screenshots an
 ## Release directory convention
 
 `mods/<category>/<aircraft-or-mod-id>/v<version>/` contains only the public release files, checksums and release notes. For example, `mods/realism-mods/A330/v1.1/`. Keep catalog download URLs relative to the site root and use native on-demand download links. Never preload release binaries.
+
+## Mod licensing
+
+Public mod contributions are covered by [AMY-CML v1.0](mods/LICENSE.md) unless expressly stated otherwise. Include a copy of the license in every release folder and link to it from the download area. Website and research-lab code are outside this license. Do not assume third-party assets are licensed by Yanis.
