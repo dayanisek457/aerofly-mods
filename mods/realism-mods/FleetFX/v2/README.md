@@ -58,7 +58,6 @@ The successor to the A330 Realism Pack v1.1 visual editions, bringing enhanced v
 - Optimized emitter distribution and shared animation calculations.
 - Three editions — Lite, Performance and Detail.
 - All editions retain every applicable visual effect family.
-- Optional offline winglet configuration tool.
 
 ## Supported aircraft
 
@@ -72,16 +71,16 @@ FleetFX v2 focuses exclusively on visual effects and lighting. Aircraft physics,
 
 Install only one edition at a time and remove previous versions of FleetFX and the standalone A330 Realism Pack before installing. Back up your files, restart the simulator and restore the backup if a problem occurs.
 
-A320ceo supports CFM and IAE configurations and defaults to sharklets. Use the optional selector for fence-equipped repaints. Automatic split-scimitar selection remains experimental. Further compatibility improvements will be made based on community feedback.
+A320ceo supports CFM and IAE configurations and defaults to sharklets. Automatic split-scimitar selection remains experimental. Further compatibility improvements will be made based on community feedback.
 
 Offline package, graph and regression checks passed for all 57 packaged systems (19 aircraft × 3 editions). This is not a guarantee of simulator or device compatibility; performance varies by device and renderer.
 
-## Editions and optional selector
+## Editions
 
 - Lite: lower visual complexity for performance-sensitive devices.
 - Performance: balanced effects; suggested starting point.
 - Detail: higher visual complexity, with a greater potential FPS impact.
 
-Each edition is a standalone TME containing all 19 aircraft. Download only one. To configure fixed wingtips, open the optional FleetFX-v2-Selector.html in a recent Chrome or Edge, select your original unmodified v2 TME, choose the appropriate tips, and save the custom TME. Use only one original or custom TME. The tool works locally; no upload is required.
+Each edition is a standalone TME containing all 19 aircraft. Download only one.
 
 Original mod developed by Yanis — Aerofly Mods by Yanis. Licensed under AMY-CML v1.0; free personal non-commercial use and private modifications, credits required, redistribution requires prior written approval. Third-party simulator assets are not licensed by these terms.

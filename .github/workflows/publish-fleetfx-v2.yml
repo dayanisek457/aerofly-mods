@@ -36,4 +36,4 @@ jobs:
             echo "FleetFX v2 already exists."
             exit 0
           fi
-          gh release create fleetfx-v2 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "FleetFX v2" --notes-file README.md FleetFX-v2-Lite.tme FleetFX-v2-Performance.tme FleetFX-v2-Detail.tme FleetFX-v2-Selector.html LICENSE.md SHA256SUMS
+          gh release create fleetfx-v2 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "FleetFX v2" --notes-file README.md FleetFX-v2-Lite.tme FleetFX-v2-Performance.tme FleetFX-v2-Detail.tme LICENSE.md SHA256SUMS
