@@ -1,0 +1,37 @@
+name: Publish FleetFX v2 release
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'mods/realism-mods/FleetFX/v2/SHA256SUMS'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fleetfx-v2-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check release time
+        run: |
+          test "$(date -u +%s)" -ge "$(date -u -d '2027-01-01 10:00:00 UTC' +%s)"
+      - name: Check out publication commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify published binaries
+        working-directory: mods/realism-mods/FleetFX/v2
+        run: sha256sum --check SHA256SUMS
+      - name: Publish GitHub release once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: mods/realism-mods/FleetFX/v2
+        run: |
+          set -euo pipefail
+          if gh release view fleetfx-v2 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "FleetFX v2 already exists."
+            exit 0
+          fi
+          gh release create fleetfx-v2 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "FleetFX v2" --notes-file README.md FleetFX-v2-Lite.tme FleetFX-v2-Performance.tme FleetFX-v2-Detail.tme FleetFX-v2-Selector.html LICENSE.md SHA256SUMS
