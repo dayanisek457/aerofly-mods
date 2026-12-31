@@ -97,3 +97,25 @@ byId('next').addEventListener('click',()=>showShot(current+1));
 dialog.addEventListener('click',e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)dialog.close();}});
 dialog.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();showShot(current+1);}else if(e.key==='ArrowLeft'){e.preventDefault();showShot(current-1);}});
 dialog.addEventListener('close',()=>{if(returnFocus)returnFocus.focus();});
+
+// Native same-origin download links keep the page open. Never fetch or preload TME files.
+// Acknowledges the click, not completion (native downloads expose no completion event).
+const thanks = byId('download-thanks');
+let thanksShown = false, thanksTimer;
+try { thanksShown = sessionStorage.getItem('amy-download-thanks') === '1'; } catch (_) {}
+function dismissThanks(){ clearTimeout(thanksTimer); thanks.hidden = true; }
+byId('dismiss-thanks').addEventListener('click',dismissThanks);
+thanks.querySelector('.thanks-support').addEventListener('click',dismissThanks);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!thanks.hidden)dismissThanks();});
+byId('editions').addEventListener('click',e=>{
+  const link=e.target.closest('a[download]');
+  if(!link||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||thanksShown)return;
+  thanksShown=true;
+  try { sessionStorage.setItem('amy-download-thanks','1'); } catch (_) {}
+  // Do not prevent default or delay the actual download.
+  thanks.hidden=false;
+  byId('download-thanks-title').textContent='Thanks for downloading! ♡';
+  thanksTimer=setTimeout(dismissThanks,18000);
+});
+thanks.addEventListener('pointerenter',()=>clearTimeout(thanksTimer));
+thanks.addEventListener('focusin',()=>clearTimeout(thanksTimer));

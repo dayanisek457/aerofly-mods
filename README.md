@@ -33,3 +33,7 @@ Public mod contributions are covered by [AMY-CML v1.0](mods/LICENSE.md) unless e
 ## Community navigation
 
 The header includes a highlighted Donate link to the existing optional Stripe donation section and a Discord link to https://discord.gg/jvDP88bn5x. Both remain visible on narrow screens; Discord opens in a new tab.
+
+## Download thank-you
+
+Native same-origin `download` links initiate downloads without navigating away or fetching binaries during page initialization. A non-modal, dismissible thank-you appears after the first ordinary download click per tab session (sessionStorage, with an in-page fallback). It offers an optional link to the existing donation section, never blocks downloads, and auto-dismisses after 18 seconds unless hovered or focused. The notification acknowledges initiation, not successful completion, which browsers do not expose for native downloads.
