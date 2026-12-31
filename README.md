@@ -1,6 +1,6 @@
 # Aerofly Mods by Yanis
 
-Public website for independent Aerofly FS Global modifications. A330 Realism v1.1 (six editions) and archived v1.0 (three editions) are hosted as separate static TME files on GitHub Pages.
+Public website for independent Aerofly FS Global modifications. FleetFX v2 (Lite, Performance and Detail) is the featured visual mod and successor to the standalone A330 Realism visual editions. A330 Realism v1.1 and archived v1.0 remain available as separate static TME files on GitHub Pages.
 
 ## Maintenance
 
@@ -20,7 +20,7 @@ This is a dependency-free static website. GitHub Pages serves the root of the pu
 4. Serve the website locally (e.g. `python3 -m http.server 8080` from the directory containing index.html) and check the new entry, gallery, version selector and all download links before committing.
 5. Commit to main; GitHub Pages automatically deploys the updated website.
 
-Do not place private or unreleased mod files in the website repo. Screenshots and SkyX branding remain their respective owners' material; the site is an independent community project, not affiliated with IPACS, Airbus or the airlines shown.
+Do not place private or unreleased mod files in the website repo unless the owner explicitly approves public-repository staging before the website launch. Public staging is not an embargo or access-control mechanism. Screenshots and SkyX branding remain their respective owners' material; the site is an independent community project, not affiliated with IPACS, Airbus or the airlines shown.
 
 ## Release directory convention
 
@@ -37,3 +37,7 @@ The header includes a highlighted Donate link to the existing optional Stripe do
 ## Download thank-you
 
 Native same-origin `download` links initiate downloads without navigating away or fetching binaries during page initialization. A non-modal, dismissible thank-you appears after the first ordinary download click per tab session (sessionStorage, with an in-page fallback). It offers an optional link to the existing donation section, never blocks downloads, and auto-dismisses after 18 seconds unless hovered or focused. The notification acknowledges initiation, not successful completion, which browsers do not expose for native downloads.
+
+## FleetFX v2 release
+
+Scheduled for January 1, 2027 at 11:00 CET (10:00 UTC). The site displays the FleetFX preview before launch, with edition download buttons disabled and resource links hidden until the release time. The files are already staged in this public repository; this is a UI gate, not access control. The three original FleetFX-09 binaries were renamed for public distribution without changing bytes. The release includes the full changelog, license, checksums and optional offline wingtip selector. See [FleetFX v2](mods/realism-mods/FleetFX/v2/README.md). The GitHub release workflow runs at the release time (with retry slots) or when the launch marker is committed, and verifies hashes before publishing the formal release. GitHub Pages publishes the preview from main; the website automatically enables the links according to the UTC timestamp.

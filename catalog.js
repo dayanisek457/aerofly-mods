@@ -1,8 +1,166 @@
 /*
- * Public mod catalog. Add only publicly released mods and versions.
+ * Public mod catalog. Add only public or explicitly approved scheduled mods and versions.
  * The first release is the latest. Place new images in assets/.
  */
 window.MOD_CATALOG = [
+  {
+  "id": "fleetfx",
+  "name": "FleetFX",
+  "headline": [
+    "FleetFX",
+    "Visual realism"
+  ],
+  "aircraft": "19 aircraft",
+  "simulator": "Aerofly FS Global",
+  "category": "Realism",
+  "format": ".TME",
+  "featured": true,
+  "description": "The successor to A330 Realism v1.1. Bring enhanced atmospheric effects, dynamic lighting and aircraft-specific visual realism to 19 Airbus, Boeing and Bombardier aircraft — all in one TME.",
+  "summary": "Fleet-wide visual effects and lighting for 19 aircraft. All effects, three performance profiles.",
+  "hero": {
+    "src": "assets/IMG_20261231_175854.jpg",
+    "alt": "Korean Air Boeing 787 on approach with visible wing vapor",
+    "position": "50% 58%"
+  },
+  "gallery": [
+    {
+      "src": "assets/IMG_20261231_175854.jpg",
+      "title": "Wing condensation",
+      "context": "Boeing 787",
+      "detail": "Wing vapor on final approach",
+      "alt": "Korean Air Boeing 787 on approach with visible wing vapor",
+      "position": "50% 58%"
+    },
+    {
+      "src": "assets/IMG_20261231_175939.jpg",
+      "title": "Tail-strike sparks",
+      "context": "Airbus A380",
+      "detail": "Sparks at the tail during runway contact",
+      "alt": "Qatar Airways Airbus A380 with sparks beneath its tail on the runway",
+      "position": "50% 75%"
+    },
+    {
+      "src": "assets/IMG_20261231_180006.jpg",
+      "title": "Four-engine contrails",
+      "context": "Airbus A380",
+      "detail": "Four individual trails seen from below",
+      "alt": "Four-engine Qatar aircraft from below with four parallel contrails",
+      "position": "50% 52%"
+    },
+    {
+      "src": "assets/IMG_20261231_180205.jpg",
+      "title": "Dusk wing vapor",
+      "context": "Boeing 747",
+      "detail": "Atmospheric vapor in the evening light",
+      "alt": "Delta Boeing 747 seen from below with landing gear extended and wing vapor at dusk",
+      "position": "62% 55%"
+    }
+  ],
+  "releases": [
+    {
+      "version": "2",
+      "availableFrom": "2027-01-01T10:00:00Z",
+      "folder": "https://github.com/dayanisek457/aerofly-mods/tree/main/mods/realism-mods/FleetFX/v2",
+      "description": "Choose one free edition. Each TME contains the entire fleet and all visual effect families; the editions vary only in visual complexity.",
+      "compatibility": "Visual effects and lighting only. Remove previous FleetFX and standalone A330 Realism packs before installing. All 57 packaged systems passed offline checks; device performance and simulator compatibility may vary. Automatic split-scimitar selection is experimental.",
+      "changelog": [
+        "Fleet-wide expansion: Expanded support from 1 to 19 aircraft. All aircraft included in a single TME. Aircraft-specific visual effects adapted to individual geometries, engine configurations and landing gear assemblies. Support for 42 individual engine contrails and 177 mapped wheel positions.",
+        "Contrails: Extended contrails up to 390 metres. Thinner initial trails with progressive expansion and more natural dispersion. Added irregularities for a more realistic, cloud-like appearance. Improved directional visibility and reduced glare from frontal and orbit views. Independent engine response, including four-engine configurations on the A380 and B747. Refined aerodynamic movement and temperature-dependent formation.",
+        "Wing condensation: Refined curved and rolling condensation effects. Aircraft-specific wing geometry and vapor distribution. Adjusted density, brightness and viewing angles to reduce excessive glare. Improved daytime, dusk and nighttime appearance.",
+        "Touchdown smoke: Reworked three-stage smoke generation for main and nose landing gear. Softer, grayer and more dispersed smoke with reduced initial flashes. Aircraft-specific brightness compensation, particularly for the A380 and B747. Corrected nose-wheel smoke positions on seven aircraft. Refined nighttime smoke intensity.",
+        "Strike effects: Revised tail, engine and wing strike detection. Independent contact detection for individual spark groups. Dedicated 737 MAX lower-winglet strike points. Blended and split-scimitar winglet configurations for the 737NG. Wingtip fence and sharklet configurations for the A319, A320ceo and A321. Improved tail-skid positioning and deployment-sensitive effects where supported.",
+        "Lighting and additional effects: Engine startup haze across the fleet, with APU haze where installed. The Learjet 45 has no installed APU. Hot brake glow and skidding smoke available in all editions. Aircraft-specific exterior lighting adjustments. Reduced excessive landing-light glare and wing illumination.",
+        "Performance: Optimized emitter distribution and shared animation calculations. Three editions — Lite, Performance and Detail. All editions retain every visual effect family. Optional offline winglet configuration tool."
+      ],
+      "resources": [
+        {
+          "label": "Full changelog",
+          "url": "mods/realism-mods/FleetFX/v2/README.md"
+        },
+        {
+          "label": "Open winglet configuration tool",
+          "url": "mods/realism-mods/FleetFX/v2/FleetFX-v2-Selector.html"
+        },
+        {
+          "label": "Download offline selector",
+          "url": "mods/realism-mods/FleetFX/v2/FleetFX-v2-Selector.html",
+          "download": true
+        },
+        {
+          "label": "Verify file checksums",
+          "url": "mods/realism-mods/FleetFX/v2/SHA256SUMS"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Lite",
+          "description": "Lower visual complexity for performance-sensitive devices. All visual effect families included.",
+          "size": "1.14 MB",
+          "format": "TME",
+          "recommended": false,
+          "symbol": "visual",
+          "url": "mods/realism-mods/FleetFX/v2/FleetFX-v2-Lite.tme",
+          "direct": true
+        },
+        {
+          "name": "Performance",
+          "description": "Balanced visual complexity — suggested starting point. All visual effect families included.",
+          "size": "1.38 MB",
+          "format": "TME",
+          "recommended": true,
+          "symbol": "visual",
+          "url": "mods/realism-mods/FleetFX/v2/FleetFX-v2-Performance.tme",
+          "direct": true
+        },
+        {
+          "name": "Detail",
+          "description": "Highest visual complexity, with greater potential FPS impact. All visual effect families included.",
+          "size": "1.83 MB",
+          "format": "TME",
+          "recommended": false,
+          "symbol": "visual",
+          "url": "mods/realism-mods/FleetFX/v2/FleetFX-v2-Detail.tme",
+          "direct": true
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which aircraft are supported?",
+      "answer": [
+        "Airbus — A319, A320ceo, A320neo, A321, A321XLR, A330-300, A350-1000, A380.",
+        "Boeing — B737 Classic, B737-800, B737-900, B737 MAX 9, B747-400, B777-300ER, B777F, B787-8, B787-9.",
+        "Bombardier — CRJ900 and Learjet 45."
+      ]
+    },
+    {
+      "question": "How do I install FleetFX v2?",
+      "answer": [
+        "Back up your original files. Remove previous FleetFX versions and the standalone A330 Realism Pack. Download one edition and use the installation method appropriate to your device and simulator build. Restart Aerofly FS Global. If you have problems, remove the mod and restore your backup.",
+        "Do not install multiple editions or a custom and unmodified TME simultaneously."
+      ]
+    },
+    {
+      "question": "Does FleetFX change flight physics or aircraft systems?",
+      "answer": [
+        "No. FleetFX v2 changes visual effects and exterior lighting only. Aircraft physics, systems, cameras and audio remain unchanged."
+      ]
+    },
+    {
+      "question": "Which edition should I choose?",
+      "answer": [
+        "Lite is intended for performance-sensitive devices, Performance balances visual complexity and performance, and Detail offers higher visual complexity. All three cover the same aircraft and effect families. Actual frame rates depend on your device and renderer."
+      ]
+    },
+    {
+      "question": "What about different winglets?",
+      "answer": [
+        "Use the optional offline selector linked above to choose fixed wingtip configurations for your aircraft. Select an original, unmodified v2 file. Automatic split-scimitar selection remains experimental; use a fixed configuration if necessary. The A320ceo defaults to sharklets; select a fixed fence configuration for fence-equipped repaints."
+      ]
+    }
+  ]
+},
   {
     id: 'a330-realism',
     name: 'A330 Realism',
@@ -11,9 +169,9 @@ window.MOD_CATALOG = [
     simulator: 'Aerofly FS Global',
     category: 'Realism',
     format: '.TME',
-    featured: true,
+    featured: false,
     description: 'Bring the Airbus A330-300 to life in Aerofly FS Global. Atmospheric effects, dynamic aircraft visuals and a more immersive flying experience.',
-    summary: 'Atmospheric effects and a more immersive A330 flying experience.',
+    summary: 'Standalone legacy release for the A330. FleetFX v2 succeeds its visual editions; older Full editions remain available.',
     hero: { src: 'assets/hero.jpg', alt: 'Airbus A330-300 in flight with visible contrails in Aerofly FS Global', position: '55% 49%' },
     gallery: [
       { src: 'assets/shot2.jpg', title: 'Wing condensation', detail: 'Atmospheric vapor on approach', context: 'Approach', alt: 'Qatar A330 with landing gear extended and vapor trailing from both wings', position: '50% 65%' },
