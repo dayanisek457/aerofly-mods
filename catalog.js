@@ -15,8 +15,8 @@ window.MOD_CATALOG = [
     "category": "Realism",
     "format": ".TME",
     "featured": true,
-    "description": "The successor to A330 Realism v1.1. Bring enhanced atmospheric effects, dynamic lighting and aircraft-specific visual realism to 19 Airbus, Boeing and Bombardier aircraft — all in one TME.",
-    "summary": "Fleet-wide visual effects and lighting for 19 aircraft. All effects, three performance profiles.",
+    "description": "Fleet-wide atmospheric and contact visual effects for 19 Airbus, Boeing and Bombardier aircraft in one TME. The latest version focuses on Android stability and retains original aircraft lighting.",
+    "summary": "Visual effects for 19 aircraft, three performance profiles and original aircraft lighting in v2.1.",
     "hero": {
       "src": "assets/IMG_20261231_175854.jpg",
       "alt": "Korean Air Boeing 787 on approach with visible wing vapor",
@@ -57,6 +57,62 @@ window.MOD_CATALOG = [
       }
     ],
     "releases": [
+      {
+        "version": "2.1",
+        "folder": "https://github.com/dayanisek457/aerofly-mods/tree/main/mods/realism-mods/FleetFX/v2.1",
+        "description": "Android-focused stability and visual effects update. Choose one free edition. Each TME contains 19 aircraft definitions and all visual effect families.",
+        "compatibility": "Aerofly FS Global on Android. Original exterior lighting is retained. Remove previous FleetFX and standalone A330 Realism packs before installing. All 57 packaged systems passed offline checks. The earlier RC2 A350 test succeeded on Vulkan; v2.1 itself has not been runtime-tested across the fleet. A320ceo and Learjet 45 effect loading remains unconfirmed. PC/Mac unsupported.",
+        "changelog": [
+          "Stability: Fleet-wide wing vapor sampling and shared animation calculations, based on the A350 Vulkan orbit test. Fewer overlapping emitters on heavy aircraft and optimized multi-bogie touchdown smoke and startup haze.",
+          "Stock exterior lighting: Removed all FleetFX exterior lighting overrides and 150 added lighting cones per edition. Smoke, vapor, sparks, startup haze, brake glow and skidding smoke remain.",
+          "Contrails: Independent engine N1 activation. Power ramps from zero through 45% N1 to full at 60%; delayed trail zones stop at or below 45%. Existing atmospheric conditions and trail lengths remain.",
+          "Detail: Sheet and main wing-vapor size increased by 7.5% to compensate for sparser sampling. Visual density and Vulkan stability require further device validation.",
+          "Aircraft loading: A320ceo and Learjet 45 moved to the front of the archive and lighting dependencies removed. Both are included; device confirmation is pending.",
+          "All three editions retain 42 engine trail channels, 177 wheel origins and 60 startup outlets across the 19 aircraft definitions."
+        ],
+        "resources": [
+          {
+            "label": "Full changelog",
+            "url": "mods/realism-mods/FleetFX/v2.1/README.md"
+          },
+          {
+            "label": "Verify file checksums",
+            "url": "mods/realism-mods/FleetFX/v2.1/SHA256SUMS"
+          }
+        ],
+        "editions": [
+          {
+            "name": "Lite",
+            "description": "Lower visual complexity for performance-sensitive devices. All visual effect families included.",
+            "size": "1.05 MB",
+            "format": "TME",
+            "recommended": false,
+            "symbol": "visual",
+            "url": "mods/realism-mods/FleetFX/v2.1/FleetFX-v2.1-Lite.tme",
+            "direct": true
+          },
+          {
+            "name": "Performance",
+            "description": "Balanced visual complexity — suggested starting point. All visual effect families included.",
+            "size": "1.23 MB",
+            "format": "TME",
+            "recommended": true,
+            "symbol": "visual",
+            "url": "mods/realism-mods/FleetFX/v2.1/FleetFX-v2.1-Performance.tme",
+            "direct": true
+          },
+          {
+            "name": "Detail",
+            "description": "Highest visual complexity, with greater potential FPS impact. All visual effect families included.",
+            "size": "1.49 MB",
+            "format": "TME",
+            "recommended": false,
+            "symbol": "visual",
+            "url": "mods/realism-mods/FleetFX/v2.1/FleetFX-v2.1-Detail.tme",
+            "direct": true
+          }
+        ]
+      },
       {
         "version": "2",
         "availableFrom": "2027-01-01T10:00:00Z",
@@ -126,7 +182,7 @@ window.MOD_CATALOG = [
         ]
       },
       {
-        "question": "How do I install FleetFX v2?",
+        "question": "How do I install FleetFX?",
         "answer": [
           "Back up your original files. Remove previous FleetFX versions and the standalone A330 Realism Pack. Download one edition and use the installation method appropriate to your device and simulator build. Restart Aerofly FS Global. If you have problems, remove the mod and restore your backup.",
           "Do not install multiple editions simultaneously."
@@ -135,13 +191,19 @@ window.MOD_CATALOG = [
       {
         "question": "Does FleetFX change flight physics or aircraft systems?",
         "answer": [
-          "No. FleetFX v2 changes visual effects and exterior lighting only. Aircraft physics, systems, cameras and audio remain unchanged."
+          "No. FleetFX v2.1 adds visual effects while retaining stock exterior lighting. Aircraft physics, systems, cameras and audio remain unchanged. The older v2 also included lighting overrides."
         ]
       },
       {
         "question": "Which edition should I choose?",
         "answer": [
           "Lite is intended for performance-sensitive devices, Performance balances visual complexity and performance, and Detail offers higher visual complexity. All three cover the same aircraft and effect families. Actual frame rates depend on your device and renderer."
+        ]
+      },
+      {
+        "question": "Does FleetFX v2.1 support Vulkan?",
+        "answer": [
+          "Optimized for Android. The earlier RC2 A350 landing orbit test succeeded under Vulkan on one device; universal compatibility is not established. Try Performance or Lite if Detail causes issues. Report your aircraft, edition, simulator build and renderer."
         ]
       }
     ]

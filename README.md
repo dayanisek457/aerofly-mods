@@ -41,3 +41,7 @@ Native same-origin `download` links initiate downloads without navigating away o
 ## FleetFX v2 release
 
 Scheduled for January 1, 2027 at 11:00 CET (10:00 UTC). The site displays the FleetFX preview before launch, with edition download buttons disabled and resource links hidden until the release time. The files are already staged in this public repository; this is a UI gate, not access control. The three original FleetFX-09 binaries were renamed for public distribution without changing bytes. The release includes the full changelog, license and checksums. See [FleetFX v2](mods/realism-mods/FleetFX/v2/README.md). The GitHub release workflow runs at the release time (with retry slots) or when the launch marker is committed, and verifies hashes before publishing the formal release. GitHub Pages publishes the preview from main; the website automatically enables the links according to the UTC timestamp.
+
+## FleetFX v2.1 — 2 January 2027
+
+The latest Android-focused release removes exterior lighting overrides, optimizes visual effects across the fleet and introduces independent N1 contrail thresholds. The original v2 remains available via the version selector. See [v2.1 downloads and changelog](mods/realism-mods/FleetFX/v2.1/README.md). Offline validation passed; device compatibility remains subject to testing.
